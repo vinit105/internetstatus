@@ -1,0 +1,21 @@
+services:
+  internetstatus:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      REGION: "local"
+      LOG_LEVEL: "info"
+      READ_TIMEOUT: "5s"
+      WRITE_TIMEOUT: "10s"
+      IDLE_TIMEOUT: "60s"
+      SHUTDOWN_TIMEOUT: "10s"
+      PING_INTERVAL: "30s"
+      MAX_CONNECTIONS: "4096"
+      MAX_HEADER_BYTES: "1048576"
+      RATE_LIMIT_RPS: "200"
+      RATE_LIMIT_BURST: "400"
+      ENABLE_METRICS: "true"
+      ENABLE_WS: "true"
+      APP_VERSION: "dev"
